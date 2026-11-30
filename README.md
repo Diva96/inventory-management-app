@@ -48,8 +48,6 @@ pip install pytest
 pytest -v
 ```
 
-
-
 ## Project structure
 
 ```
@@ -62,7 +60,7 @@ docs/screenshot.png
 
 ## Tech stack
 
-Python · Tkinter · ttkbootstrap · JSON · pytest · GitHub Actions
+Python · Tkinter · ttkbootstrap · JSON · pytest
 
 ## Author
 
