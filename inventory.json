@@ -1,0 +1,98 @@
+{
+    "001": {
+        "sku": "001",
+        "name": "Clean Code",
+        "category": "Programming",
+        "quantity": 14,
+        "reorder_threshold": 5,
+        "reorder_amount": 20,
+        "unit_price": 32.99,
+        "supplier": "Pearson",
+        "last_updated": "2026-11-28 10:15",
+        "on_order": false
+    },
+    "002": {
+        "sku": "002",
+        "name": "The Pragmatic Programmer",
+        "category": "Programming",
+        "quantity": 4,
+        "reorder_threshold": 5,
+        "reorder_amount": 15,
+        "unit_price": 39.5,
+        "supplier": "Addison-Wesley",
+        "last_updated": "2026-11-28 10:15",
+        "on_order": true
+    },
+    "003": {
+        "sku": "003",
+        "name": "Python Crash Course",
+        "category": "Programming",
+        "quantity": 22,
+        "reorder_threshold": 8,
+        "reorder_amount": 25,
+        "unit_price": 27.95,
+        "supplier": "No Starch Press",
+        "last_updated": "2026-11-28 10:15",
+        "on_order": false
+    },
+    "004": {
+        "sku": "004",
+        "name": "Designing Data-Intensive Applications",
+        "category": "Databases",
+        "quantity": 3,
+        "reorder_threshold": 4,
+        "reorder_amount": 10,
+        "unit_price": 44.99,
+        "supplier": "O'Reilly",
+        "last_updated": "2026-11-28 10:15",
+        "on_order": true
+    },
+    "005": {
+        "sku": "005",
+        "name": "Atomic Habits",
+        "category": "Self-help",
+        "quantity": 31,
+        "reorder_threshold": 10,
+        "reorder_amount": 30,
+        "unit_price": 16.99,
+        "supplier": "Penguin",
+        "last_updated": "2026-11-28 10:15",
+        "on_order": false
+    },
+    "006": {
+        "sku": "006",
+        "name": "Sapiens",
+        "category": "History",
+        "quantity": 9,
+        "reorder_threshold": 6,
+        "reorder_amount": 20,
+        "unit_price": 14.99,
+        "supplier": "Vintage",
+        "last_updated": "2026-11-28 10:15",
+        "on_order": false
+    },
+    "007": {
+        "sku": "007",
+        "name": "The Hobbit",
+        "category": "Fiction",
+        "quantity": 18,
+        "reorder_threshold": 6,
+        "reorder_amount": 20,
+        "unit_price": 9.99,
+        "supplier": "HarperCollins",
+        "last_updated": "2026-11-28 10:15",
+        "on_order": false
+    },
+    "008": {
+        "sku": "008",
+        "name": "Dune",
+        "category": "Fiction",
+        "quantity": 6,
+        "reorder_threshold": 6,
+        "reorder_amount": 15,
+        "unit_price": 10.99,
+        "supplier": "Hodder",
+        "last_updated": "2026-11-28 10:15",
+        "on_order": true
+    }
+}

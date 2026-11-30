@@ -1,0 +1,352 @@
+[
+    {
+        "timestamp": "2026-08-03 09:00",
+        "sku": "006",
+        "name": "Sapiens",
+        "quantity": 3,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-08-04 09:00",
+        "sku": "002",
+        "name": "The Pragmatic Programmer",
+        "quantity": 6,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-08-05 13:00",
+        "sku": "004",
+        "name": "Designing Data-Intensive Applications",
+        "quantity": 1,
+        "direction": "BUY"
+    },
+    {
+        "timestamp": "2026-08-09 16:00",
+        "sku": "002",
+        "name": "The Pragmatic Programmer",
+        "quantity": 4,
+        "direction": "BUY"
+    },
+    {
+        "timestamp": "2026-08-13 16:00",
+        "sku": "002",
+        "name": "The Pragmatic Programmer",
+        "quantity": 4,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-08-14 20:00",
+        "sku": "007",
+        "name": "The Hobbit",
+        "quantity": 1,
+        "direction": "BUY"
+    },
+    {
+        "timestamp": "2026-08-16 00:00",
+        "sku": "003",
+        "name": "Python Crash Course",
+        "quantity": 5,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-08-18 04:00",
+        "sku": "002",
+        "name": "The Pragmatic Programmer",
+        "quantity": 10,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-08-20 04:00",
+        "sku": "004",
+        "name": "Designing Data-Intensive Applications",
+        "quantity": 6,
+        "direction": "BUY"
+    },
+    {
+        "timestamp": "2026-08-21 08:00",
+        "sku": "001",
+        "name": "Clean Code",
+        "quantity": 10,
+        "direction": "BUY"
+    },
+    {
+        "timestamp": "2026-08-25 13:00",
+        "sku": "007",
+        "name": "The Hobbit",
+        "quantity": 6,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-08-29 15:00",
+        "sku": "005",
+        "name": "Atomic Habits",
+        "quantity": 4,
+        "direction": "BUY"
+    },
+    {
+        "timestamp": "2026-08-31 15:00",
+        "sku": "005",
+        "name": "Atomic Habits",
+        "quantity": 9,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-09-03 20:00",
+        "sku": "008",
+        "name": "Dune",
+        "quantity": 5,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-09-04 20:00",
+        "sku": "007",
+        "name": "The Hobbit",
+        "quantity": 3,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-09-06 23:00",
+        "sku": "007",
+        "name": "The Hobbit",
+        "quantity": 1,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-09-08 05:00",
+        "sku": "006",
+        "name": "Sapiens",
+        "quantity": 6,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-09-11 09:00",
+        "sku": "008",
+        "name": "Dune",
+        "quantity": 10,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-09-12 15:00",
+        "sku": "002",
+        "name": "The Pragmatic Programmer",
+        "quantity": 5,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-09-13 15:00",
+        "sku": "005",
+        "name": "Atomic Habits",
+        "quantity": 11,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-09-17 17:00",
+        "sku": "007",
+        "name": "The Hobbit",
+        "quantity": 11,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-09-18 20:00",
+        "sku": "006",
+        "name": "Sapiens",
+        "quantity": 3,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-09-19 23:00",
+        "sku": "001",
+        "name": "Clean Code",
+        "quantity": 4,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-09-22 04:00",
+        "sku": "004",
+        "name": "Designing Data-Intensive Applications",
+        "quantity": 7,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-09-26 04:00",
+        "sku": "003",
+        "name": "Python Crash Course",
+        "quantity": 8,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-09-29 05:00",
+        "sku": "007",
+        "name": "The Hobbit",
+        "quantity": 9,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-10-03 07:00",
+        "sku": "007",
+        "name": "The Hobbit",
+        "quantity": 4,
+        "direction": "BUY"
+    },
+    {
+        "timestamp": "2026-10-04 08:00",
+        "sku": "003",
+        "name": "Python Crash Course",
+        "quantity": 4,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-10-06 08:00",
+        "sku": "008",
+        "name": "Dune",
+        "quantity": 10,
+        "direction": "BUY"
+    },
+    {
+        "timestamp": "2026-10-09 10:00",
+        "sku": "001",
+        "name": "Clean Code",
+        "quantity": 3,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-10-12 14:00",
+        "sku": "006",
+        "name": "Sapiens",
+        "quantity": 3,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-10-13 17:00",
+        "sku": "007",
+        "name": "The Hobbit",
+        "quantity": 7,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-10-17 17:00",
+        "sku": "008",
+        "name": "Dune",
+        "quantity": 11,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-10-18 18:00",
+        "sku": "002",
+        "name": "The Pragmatic Programmer",
+        "quantity": 4,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-10-20 18:00",
+        "sku": "006",
+        "name": "Sapiens",
+        "quantity": 10,
+        "direction": "BUY"
+    },
+    {
+        "timestamp": "2026-10-21 18:00",
+        "sku": "003",
+        "name": "Python Crash Course",
+        "quantity": 9,
+        "direction": "BUY"
+    },
+    {
+        "timestamp": "2026-10-24 22:00",
+        "sku": "001",
+        "name": "Clean Code",
+        "quantity": 2,
+        "direction": "BUY"
+    },
+    {
+        "timestamp": "2026-10-28 23:00",
+        "sku": "005",
+        "name": "Atomic Habits",
+        "quantity": 6,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-11-01 02:00",
+        "sku": "002",
+        "name": "The Pragmatic Programmer",
+        "quantity": 2,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-11-05 05:00",
+        "sku": "008",
+        "name": "Dune",
+        "quantity": 5,
+        "direction": "BUY"
+    },
+    {
+        "timestamp": "2026-11-07 05:00",
+        "sku": "006",
+        "name": "Sapiens",
+        "quantity": 12,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-11-11 11:00",
+        "sku": "003",
+        "name": "Python Crash Course",
+        "quantity": 9,
+        "direction": "BUY"
+    },
+    {
+        "timestamp": "2026-11-13 15:00",
+        "sku": "006",
+        "name": "Sapiens",
+        "quantity": 3,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-11-14 21:00",
+        "sku": "005",
+        "name": "Atomic Habits",
+        "quantity": 11,
+        "direction": "BUY"
+    },
+    {
+        "timestamp": "2026-11-18 01:00",
+        "sku": "006",
+        "name": "Sapiens",
+        "quantity": 3,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-11-20 05:00",
+        "sku": "006",
+        "name": "Sapiens",
+        "quantity": 11,
+        "direction": "BUY"
+    },
+    {
+        "timestamp": "2026-11-22 11:00",
+        "sku": "004",
+        "name": "Designing Data-Intensive Applications",
+        "quantity": 7,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-11-24 12:00",
+        "sku": "008",
+        "name": "Dune",
+        "quantity": 6,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-11-25 12:00",
+        "sku": "005",
+        "name": "Atomic Habits",
+        "quantity": 8,
+        "direction": "SELL"
+    },
+    {
+        "timestamp": "2026-11-27 17:00",
+        "sku": "006",
+        "name": "Sapiens",
+        "quantity": 8,
+        "direction": "SELL"
+    }
+]
